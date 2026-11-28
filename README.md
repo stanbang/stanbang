@@ -11,7 +11,7 @@ I enjoy building interactive experiences, developing efficient software systems,
 I love exploring how technology, creativity, and problem-solving come together to create meaningful digital experiences.
 
 * 🌍  I'm based in Singapore
-* 🖥️  See my portfolio at [https://stanleylur.vercel.app/](http://stanleylur.vercel.app/)
+* 🖥️  See my portfolio at [https://stanleylur.vercel.app/](http://stanleylur.com/)
 * ✉️  You can contact me at [lurpeihao@gmail.com](mailto:lurpeihao@gmail.com)
 * 👥  I'm looking to collaborate on exciting projects, learning new technologies, and connecting with fellow developers and engineers.
 
